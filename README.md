@@ -1,3 +1,4 @@
+ HEAD
 # 名有灵犀 · AI 智能起名网站（V1.0）
 
 智能化、个性化、多场景起名服务平台。基于 **Vue 3 + Vite + Element Plus + Pinia + Vue Router** 构建的响应式 Web 应用。
@@ -115,3 +116,6 @@ name-generator/
 10. ✅ AI 个性化推荐（「猜你喜欢」基于收藏偏好）
 
 后端新增：`backend/routes/`（auth/favorites/admin）、`backend/data/store.js`（JSON 持久化，生产可迁移 MySQL，见 `backend/schema.sql`）。
+=======
+# getname
+0618d23db4b7d2266e843a80f106d42535da4eee
